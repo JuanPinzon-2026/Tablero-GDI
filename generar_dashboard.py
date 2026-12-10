@@ -62,6 +62,7 @@ else:
 
 EXCELS_MAIN = [
     os.path.join(ORDENES_DIR, "Ordenes con novedad Junio - dic.xlsx"),
+    os.path.join(ORDENES_DIR, "Ordenes con novedad dic - feb.xlsx"),
 ]
 
 # Excel IXC (Total ORs generadas en IX Comercio) — guardar con este nombre en la carpeta Dashboard
@@ -70,6 +71,7 @@ IXC_EXCEL = os.path.join(BASE, "IXComercio.xlsx")
 EXCELS_SS = [
     os.path.join(ORDENES_DIR, "Ordenes con novedad Enero (1).xlsx"),
     os.path.join(ORDENES_DIR, "Ordenes con novedad Junio - dic.xlsx"),
+    os.path.join(ORDENES_DIR, "Ordenes con novedad dic - feb.xlsx"),
 ]
 
 # -- Mapeo de columnas --------------------------------------------------------
